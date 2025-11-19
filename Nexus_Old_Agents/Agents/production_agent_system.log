@@ -1,0 +1,106 @@
+2025-10-24 23:04:22,686 - sentence_transformers.SentenceTransformer - INFO - [22456] - Use pytorch device_name: cpu
+2025-10-24 23:04:22,686 - sentence_transformers.SentenceTransformer - INFO - [22456] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-24 23:04:27,808 - chromadb.telemetry.product.posthog - INFO - [22456] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-24 23:04:27,943 - __main__ - INFO - [22456] - Tesseract OCR engine initialized
+2025-10-24 23:04:27,943 - __main__ - INFO - [22456] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-10-24 23:04:27,944 - __main__ - INFO - [22456] - ProductionMainAgent initialized successfully
+2025-10-24 23:04:48,246 - __main__ - INFO - [22456] - Tool chain planned: WebSearch
+2025-10-24 23:04:48,247 - __main__ - INFO - [22456] - Step 1: Executing WebSearch
+2025-10-24 23:17:14,325 - __main__ - INFO - [22456] - Tool chain planned: Calculator
+2025-10-24 23:17:14,327 - __main__ - INFO - [22456] - Step 1: Executing Calculator
+2025-10-24 23:17:37,714 - __main__ - INFO - [22456] - Tool chain planned: Calculator
+2025-10-24 23:17:37,716 - __main__ - INFO - [22456] - Step 1: Executing Calculator
+2025-10-24 23:42:58,442 - __main__ - INFO - [22456] - Tool chain planned: Calculator
+2025-10-24 23:42:58,444 - __main__ - INFO - [22456] - Step 1: Executing Calculator
+2025-10-24 23:43:06,852 - __main__ - INFO - [22456] - Shutting down DocumentImageAgent...
+2025-10-24 23:43:06,855 - __main__ - INFO - [22456] - DocumentImageAgent shutdown complete
+2025-10-24 23:43:06,856 - __main__ - INFO - [22456] - Production Main Agent shutdown complete
+2025-10-24 23:43:18,260 - sentence_transformers.SentenceTransformer - INFO - [40100] - Use pytorch device_name: cpu
+2025-10-24 23:43:18,260 - sentence_transformers.SentenceTransformer - INFO - [40100] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-24 23:43:23,040 - chromadb.telemetry.product.posthog - INFO - [40100] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-24 23:43:23,213 - __main__ - INFO - [40100] - Tesseract OCR engine initialized
+2025-10-24 23:43:23,213 - __main__ - INFO - [40100] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-10-24 23:43:23,213 - __main__ - INFO - [40100] - ProductionMainAgent initialized successfully
+2025-10-24 23:43:27,490 - __main__ - INFO - [40100] - Tool chain planned: Calculator
+2025-10-24 23:43:27,490 - __main__ - INFO - [40100] - Step 1: Executing Calculator
+2025-10-24 23:43:32,775 - __main__ - INFO - [40100] - Shutting down DocumentImageAgent...
+2025-10-24 23:43:32,775 - __main__ - INFO - [40100] - DocumentImageAgent shutdown complete
+2025-10-24 23:43:32,776 - __main__ - INFO - [40100] - Production Main Agent shutdown complete
+2025-10-24 23:43:58,026 - sentence_transformers.SentenceTransformer - INFO - [3212] - Use pytorch device_name: cpu
+2025-10-24 23:43:58,026 - sentence_transformers.SentenceTransformer - INFO - [3212] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-24 23:44:01,953 - chromadb.telemetry.product.posthog - INFO - [3212] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-24 23:44:02,016 - __main__ - INFO - [3212] - Tesseract OCR engine initialized
+2025-10-24 23:44:02,016 - __main__ - INFO - [3212] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-10-24 23:44:02,016 - __main__ - INFO - [3212] - ProductionMainAgent initialized successfully
+2025-10-24 23:45:44,611 - __main__ - INFO - [3212] - Shutting down DocumentImageAgent...
+2025-10-24 23:45:44,611 - __main__ - INFO - [3212] - DocumentImageAgent shutdown complete
+2025-10-24 23:45:44,611 - __main__ - INFO - [3212] - Production Main Agent shutdown complete
+2025-10-24 23:45:53,730 - sentence_transformers.SentenceTransformer - INFO - [21176] - Use pytorch device_name: cpu
+2025-10-24 23:45:53,730 - sentence_transformers.SentenceTransformer - INFO - [21176] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-24 23:46:07,096 - chromadb.telemetry.product.posthog - INFO - [21176] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-24 23:46:07,155 - __main__ - INFO - [21176] - Tesseract OCR engine initialized
+2025-10-24 23:46:07,155 - __main__ - INFO - [21176] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-10-24 23:46:07,155 - __main__ - INFO - [21176] - ProductionMainAgent initialized successfully
+2025-10-24 23:46:18,992 - __main__ - INFO - [21176] - Tool chain planned: Calculator
+2025-10-24 23:46:18,992 - __main__ - INFO - [21176] - Step 1: Executing Calculator
+2025-10-24 23:46:32,982 - __main__ - INFO - [21176] - Tool chain planned: Calculator
+2025-10-24 23:46:32,982 - __main__ - INFO - [21176] - Step 1: Executing Calculator
+2025-10-24 23:46:39,770 - __main__ - INFO - [21176] - Tool chain planned: Calculator
+2025-10-24 23:46:39,770 - __main__ - INFO - [21176] - Step 1: Executing Calculator
+2025-10-24 23:48:15,438 - sentence_transformers.SentenceTransformer - INFO - [40444] - Use pytorch device_name: cpu
+2025-10-24 23:48:15,440 - sentence_transformers.SentenceTransformer - INFO - [40444] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-24 23:48:19,361 - chromadb.telemetry.product.posthog - INFO - [40444] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-24 23:48:19,415 - __main__ - INFO - [40444] - Tesseract OCR engine initialized
+2025-10-24 23:48:19,415 - __main__ - INFO - [40444] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-10-24 23:48:19,415 - __main__ - INFO - [40444] - ProductionMainAgent initialized successfully
+2025-10-24 23:48:38,993 - __main__ - INFO - [40444] - Tool chain planned: Calculator
+2025-10-24 23:48:38,994 - __main__ - INFO - [40444] - Step 1: Executing Calculator
+2025-10-24 23:48:55,197 - __main__ - INFO - [40444] - Shutting down DocumentImageAgent...
+2025-10-24 23:48:55,197 - __main__ - INFO - [40444] - DocumentImageAgent shutdown complete
+2025-10-24 23:48:55,198 - __main__ - INFO - [40444] - Production Main Agent shutdown complete
+2025-10-24 23:54:36,785 - sentence_transformers.SentenceTransformer - INFO - [41488] - Use pytorch device_name: cpu
+2025-10-24 23:54:36,786 - sentence_transformers.SentenceTransformer - INFO - [41488] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-24 23:54:41,223 - chromadb.telemetry.product.posthog - INFO - [41488] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-24 23:54:41,385 - __main__ - INFO - [41488] - Tesseract OCR engine initialized
+2025-10-24 23:54:41,385 - __main__ - INFO - [41488] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-10-24 23:54:41,385 - __main__ - INFO - [41488] - ProductionMainAgent initialized successfully
+2025-10-24 23:54:56,605 - __main__ - INFO - [41488] - Tool chain planned: Calculator
+2025-10-24 23:54:56,607 - __main__ - INFO - [41488] - Step 1: Executing Calculator
+2025-10-25 00:47:48,468 - __main__ - INFO - [41488] - Tool chain planned: Calculator
+2025-10-25 00:47:48,473 - __main__ - INFO - [41488] - Step 1: Executing Calculator
+2025-10-25 00:47:52,671 - __main__ - INFO - [41488] - Shutting down DocumentImageAgent...
+2025-10-25 00:47:52,672 - __main__ - INFO - [41488] - DocumentImageAgent shutdown complete
+2025-10-25 00:47:52,672 - __main__ - INFO - [41488] - Production Main Agent shutdown complete
+2025-10-25 00:48:56,723 - sentence_transformers.SentenceTransformer - INFO - [13676] - Use pytorch device_name: cpu
+2025-10-25 00:48:56,723 - sentence_transformers.SentenceTransformer - INFO - [13676] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-25 00:49:01,232 - chromadb.telemetry.product.posthog - INFO - [13676] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-25 00:49:01,372 - __main__ - INFO - [13676] - Tesseract OCR engine initialized
+2025-10-25 00:49:01,373 - __main__ - INFO - [13676] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-10-25 00:49:01,373 - __main__ - INFO - [13676] - ProductionMainAgent initialized successfully
+2025-10-25 00:49:06,586 - __main__ - INFO - [13676] - Tool chain planned: Calculator
+2025-10-25 00:49:06,586 - __main__ - INFO - [13676] - Step 1: Executing Calculator
+2025-10-25 00:50:35,435 - __main__ - INFO - [13676] - Shutting down DocumentImageAgent...
+2025-10-25 00:50:35,436 - __main__ - INFO - [13676] - DocumentImageAgent shutdown complete
+2025-10-25 00:50:35,436 - __main__ - INFO - [13676] - Production Main Agent shutdown complete
+2025-10-25 00:50:47,088 - sentence_transformers.SentenceTransformer - INFO - [13972] - Use pytorch device_name: cpu
+2025-10-25 00:50:47,089 - sentence_transformers.SentenceTransformer - INFO - [13972] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-25 00:50:51,115 - chromadb.telemetry.product.posthog - INFO - [13972] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-25 00:50:51,175 - __main__ - INFO - [13972] - Tesseract OCR engine initialized
+2025-10-25 00:50:51,176 - __main__ - INFO - [13972] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-10-25 00:50:51,176 - __main__ - INFO - [13972] - ProductionMainAgent initialized successfully
+2025-10-25 00:50:54,916 - __main__ - INFO - [13972] - Tool chain planned: Calculator
+2025-10-25 00:50:54,918 - __main__ - INFO - [13972] - Step 1: Executing Calculator
+2025-10-25 00:57:23,416 - __main__ - INFO - [13972] - Shutting down DocumentImageAgent...
+2025-10-25 00:57:23,434 - __main__ - INFO - [13972] - DocumentImageAgent shutdown complete
+2025-10-25 00:57:23,435 - __main__ - INFO - [13972] - Production Main Agent shutdown complete
+2025-10-25 00:57:48,740 - sentence_transformers.SentenceTransformer - INFO - [31172] - Use pytorch device_name: cpu
+2025-10-25 00:57:48,740 - sentence_transformers.SentenceTransformer - INFO - [31172] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-25 00:57:53,024 - chromadb.telemetry.product.posthog - INFO - [31172] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-25 00:57:53,141 - __main__ - INFO - [31172] - Tesseract OCR engine initialized
+2025-10-25 00:57:53,141 - __main__ - INFO - [31172] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-10-25 00:57:53,142 - __main__ - INFO - [31172] - ProductionMainAgent initialized successfully
+2025-10-25 00:57:57,559 - __main__ - INFO - [31172] - Tool chain planned: Calculator
+2025-10-25 00:57:57,559 - __main__ - INFO - [31172] - Step 1: Executing Calculator
+2025-10-25 00:58:05,266 - __main__ - INFO - [31172] - Shutting down DocumentImageAgent...
+2025-10-25 00:58:05,266 - __main__ - INFO - [31172] - DocumentImageAgent shutdown complete
+2025-10-25 00:58:05,267 - __main__ - INFO - [31172] - Production Main Agent shutdown complete

@@ -1,0 +1,38 @@
+# Core environment
+python-dotenv
+uuid
+
+# LangChain ecosystem
+langchain
+langchain-community
+langchain-openai
+langchain-huggingface
+
+# Embeddings
+sentence-transformers
+huggingface-hub
+
+# Vector store (for RAG memory)
+chromadb
+
+# Optional alternative vector DBs (you can comment out if unused)
+lancedb
+faiss-cpu
+
+# Azure OpenAI client
+openai>=1.0.0
+
+# Utilities
+tqdm
+pandas
+numpy
+ipykernel
+
+
+
+chainlit
+langchain
+openai
+faiss-cpu
+tiktoken
+python-dotenv

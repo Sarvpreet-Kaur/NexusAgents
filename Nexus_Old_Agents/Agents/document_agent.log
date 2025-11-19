@@ -1,0 +1,88 @@
+2025-10-20 14:44:52,358 - __main__ - INFO - [19608] - Tesseract OCR engine initialized
+2025-10-20 14:44:52,358 - __main__ - INFO - [19608] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-01 20:50:25,395 - __main__ - WARNING - [104800] - Content classification dependencies not available
+2025-11-01 20:50:25,395 - __main__ - ERROR - [104800] - Tesseract dependencies not available: No module named 'pytesseract'
+2025-11-01 20:50:25,395 - __main__ - WARNING - [104800] - Tesseract OCR not available
+2025-11-01 20:50:25,395 - __main__ - INFO - [104800] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-01 20:51:01,403 - __main__ - INFO - [104855] - Tesseract OCR engine initialized
+2025-11-01 20:51:01,403 - __main__ - INFO - [104855] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-01 21:07:02,473 - __main__ - INFO - [106217] - Tesseract OCR engine initialized
+2025-11-01 21:07:02,473 - __main__ - INFO - [106217] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 06:52:13,611 - __main__ - INFO - [47098] - Tesseract OCR engine initialized
+2025-11-04 06:52:13,612 - __main__ - INFO - [47098] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 06:53:59,811 - __main__ - INFO - [47297] - Tesseract OCR engine initialized
+2025-11-04 06:53:59,811 - __main__ - INFO - [47297] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 06:54:11,126 - __main__ - INFO - [47347] - Tesseract OCR engine initialized
+2025-11-04 06:54:11,126 - __main__ - INFO - [47347] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 06:55:33,022 - __main__ - INFO - [47469] - Tesseract OCR engine initialized
+2025-11-04 06:55:33,023 - __main__ - INFO - [47469] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 06:57:18,678 - __main__ - INFO - [47644] - Tesseract OCR engine initialized
+2025-11-04 06:57:18,678 - __main__ - INFO - [47644] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 06:57:26,031 - __main__ - INFO - [47688] - Tesseract OCR engine initialized
+2025-11-04 06:57:26,032 - __main__ - INFO - [47688] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 06:57:38,781 - __main__ - INFO - [47732] - Tesseract OCR engine initialized
+2025-11-04 06:57:38,781 - __main__ - INFO - [47732] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 06:57:38,782 - __main__ - INFO - [47732] - Tesseract OCR engine initialized
+2025-11-04 06:57:38,782 - __main__ - INFO - [47732] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-11-04 07:02:55,362 - __main__ - INFO - [48356] - Tesseract OCR engine initialized
+2025-11-04 07:02:55,363 - __main__ - INFO - [48356] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 07:02:55,363 - __main__ - INFO - [48356] - Tesseract OCR engine initialized
+2025-11-04 07:02:55,363 - __main__ - INFO - [48356] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-11-04 07:05:30,989 - __main__ - INFO - [48536] - Tesseract OCR engine initialized
+2025-11-04 07:05:30,989 - __main__ - INFO - [48536] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 07:05:47,119 - __main__ - INFO - [48580] - Tesseract OCR engine initialized
+2025-11-04 07:05:47,119 - __main__ - INFO - [48580] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 07:05:47,120 - __main__ - INFO - [48580] - Tesseract OCR engine initialized
+2025-11-04 07:05:47,120 - __main__ - INFO - [48580] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-11-04 07:05:47,120 - __main__ - INFO - [48580] - Shutting down DocumentImageAgent...
+2025-11-04 07:05:47,120 - __main__ - INFO - [48580] - DocumentImageAgent shutdown complete
+2025-11-04 07:06:38,431 - __main__ - INFO - [48698] - Tesseract OCR engine initialized
+2025-11-04 07:06:38,432 - __main__ - INFO - [48698] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 07:06:38,433 - __main__ - INFO - [48698] - Tesseract OCR engine initialized
+2025-11-04 07:06:38,433 - __main__ - INFO - [48698] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-11-04 07:06:38,434 - __main__ - INFO - [48698] - Processing request 0930355a
+2025-11-04 07:06:38,536 - __main__ - WARNING - [48698] - Advanced classification failed: tesseract is not installed or it's not in your PATH. See README file for more information., using basic classification
+2025-11-04 07:06:38,537 - __main__ - INFO - [48698] - Request 0930355a: Classified as printed_image
+2025-11-04 07:06:38,550 - __main__ - ERROR - [48698] - Tesseract OCR failed: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-04 07:06:38,550 - __main__ - INFO - [48698] - Request 0930355a: Processing completed successfully in 0.12s
+2025-11-04 07:06:38,550 - __main__ - INFO - [48698] - Shutting down DocumentImageAgent...
+2025-11-04 07:06:38,550 - __main__ - INFO - [48698] - DocumentImageAgent shutdown complete
+2025-11-04 07:09:21,908 - __main__ - INFO - [49015] - Tesseract OCR engine initialized
+2025-11-04 07:09:21,908 - __main__ - INFO - [49015] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 07:09:41,212 - __main__ - INFO - [49059] - Tesseract OCR engine initialized
+2025-11-04 07:09:41,212 - __main__ - INFO - [49059] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 07:09:41,213 - __main__ - INFO - [49059] - Tesseract OCR engine initialized
+2025-11-04 07:09:41,213 - __main__ - INFO - [49059] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-11-04 07:09:41,213 - __main__ - INFO - [49059] - Processing request 75af7cde
+2025-11-04 07:09:41,293 - __main__ - WARNING - [49059] - Advanced classification failed: tesseract is not installed or it's not in your PATH. See README file for more information., using basic classification
+2025-11-04 07:09:41,294 - __main__ - INFO - [49059] - Request 75af7cde: Classified as printed_image
+2025-11-04 07:09:41,309 - __main__ - ERROR - [49059] - Tesseract OCR failed: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-04 07:09:41,309 - __main__ - INFO - [49059] - Request 75af7cde: Processing completed successfully in 0.10s
+2025-11-04 07:09:41,310 - __main__ - INFO - [49059] - Shutting down DocumentImageAgent...
+2025-11-04 07:09:41,310 - __main__ - INFO - [49059] - DocumentImageAgent shutdown complete
+2025-11-04 07:12:49,540 - __main__ - INFO - [49964] - Tesseract OCR engine initialized
+2025-11-04 07:12:49,540 - __main__ - INFO - [49964] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 07:12:49,541 - __main__ - INFO - [49964] - Tesseract OCR engine initialized
+2025-11-04 07:12:49,541 - __main__ - INFO - [49964] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-11-04 07:12:49,541 - __main__ - INFO - [49964] - Processing request fe0e98b3
+2025-11-04 07:12:50,416 - __main__ - INFO - [49964] - Request fe0e98b3: Classified as printed_image
+2025-11-04 07:12:51,337 - __main__ - INFO - [49964] - Request fe0e98b3: OCR successful with tesseract - 373 words, confidence: 0.90
+2025-11-04 07:12:51,437 - __main__ - INFO - [49964] - Request fe0e98b3: Stored in RAG memory with IDs: ['doc_57a61b5c']
+2025-11-04 07:12:51,538 - __main__ - INFO - [49964] - Request fe0e98b3: Processing completed successfully in 2.00s
+2025-11-04 07:12:51,539 - __main__ - INFO - [49964] - Shutting down DocumentImageAgent...
+2025-11-04 07:12:51,539 - __main__ - INFO - [49964] - DocumentImageAgent shutdown complete
+2025-11-04 07:19:51,022 - __main__ - INFO - [51337] - Tesseract OCR engine initialized
+2025-11-04 07:19:51,023 - __main__ - INFO - [51337] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 07:19:51,023 - __main__ - INFO - [51337] - Tesseract OCR engine initialized
+2025-11-04 07:19:51,023 - __main__ - INFO - [51337] - DocumentImageAgent initialized: document_image_rag_agent (max_workers: 28)
+2025-11-04 07:19:51,024 - __main__ - INFO - [51337] - Processing request 9be7b58f
+2025-11-04 07:19:52,315 - __main__ - INFO - [51337] - Request 9be7b58f: Classified as printed_image
+2025-11-04 07:19:54,030 - __main__ - INFO - [51337] - Request 9be7b58f: OCR successful with tesseract - 851 words, confidence: 0.90
+2025-11-04 07:19:54,130 - __main__ - INFO - [51337] - Request 9be7b58f: Stored in RAG memory with IDs: ['doc_27819d23']
+2025-11-04 07:19:54,231 - __main__ - INFO - [51337] - Request 9be7b58f: Processing completed successfully in 3.21s
+2025-11-04 07:19:54,232 - __main__ - INFO - [51337] - Shutting down DocumentImageAgent...
+2025-11-04 07:19:54,233 - __main__ - INFO - [51337] - DocumentImageAgent shutdown complete
+2025-11-04 07:20:38,870 - __main__ - INFO - [51397] - Tesseract OCR engine initialized
+2025-11-04 07:20:38,871 - __main__ - INFO - [51397] - DocumentImageAgent initialized: production_agent (max_workers: 28)
+2025-11-04 09:53:59,346 - __main__ - INFO - [63302] - Tesseract OCR engine initialized
+2025-11-04 09:53:59,346 - __main__ - INFO - [63302] - DocumentImageAgent initialized: production_agent (max_workers: 28)

@@ -1,0 +1,51 @@
+2025-10-19 22:41:39,892 - DocumentImageSubAgent - INFO - DocumentImageSubAgent prod_doc_image_processor initialized in production mode
+2025-10-19 22:44:05,373 - DocumentImageSubAgent - INFO - DocumentImageSubAgent prod_doc_image_processor cleaned up
+2025-10-19 22:49:58,730 - DocumentImageSubAgent - INFO - DocumentImageSubAgent prod_doc_image_processor initialized in production mode
+2025-10-19 22:50:14,150 - DocumentImageSubAgent - INFO - DocumentImageSubAgent prod_doc_image_processor initialized
+2025-10-19 22:50:36,495 - DocumentImageSubAgent - INFO - DocumentImageSubAgent prod_doc_image_processor cleaned up
+2025-10-19 23:03:44,274 - DocumentImageSubAgent - INFO - DocumentImageSubAgent prod_doc_image_processor initialized
+2025-10-19 23:03:54,488 - DocumentImageSubAgent - INFO - Processing request 62b9aba9-5202-4e3b-949f-3f11fce23a7c: image
+2025-10-19 23:03:54,497 - DocumentImageSubAgent - INFO - Request 62b9aba9-5202-4e3b-949f-3f11fce23a7c completed in 0.01s
+2025-10-19 23:04:43,689 - DocumentImageSubAgent - INFO - Processing request 2c110eec-529a-468a-8504-b128bf563efb: image
+2025-10-19 23:04:43,689 - DocumentImageSubAgent - INFO - Cache hit for request 2c110eec-529a-468a-8504-b128bf563efb
+2025-10-19 23:04:49,659 - DocumentImageSubAgent - INFO - DocumentImageSubAgent prod_doc_image_processor cleaned up
+2025-10-19 23:41:47,286 - DocumentImageSubAgent - INFO - DocumentImageSubAgent analysis_subagent initialized
+2025-10-19 23:43:46,814 - DocumentImageSubAgent - INFO - Initial JSON parse failed, attempting to fix common issues: Expecting property name enclosed in double quotes: line 1 column 27 (char 26)
+2025-10-19 23:43:46,815 - DocumentImageSubAgent - ERROR - Failed to parse even after fixes: Expecting ',' delimiter: line 1 column 39 (char 38)
+2025-10-19 23:44:22,951 - DocumentImageSubAgent - INFO - Initial JSON parse failed, attempting to fix common issues: Invalid \escape: line 1 column 40 (char 39)
+2025-10-19 23:44:22,952 - DocumentImageSubAgent - ERROR - Failed to parse even after fixes: Expecting ',' delimiter: line 1 column 39 (char 38)
+2025-10-20 00:24:33,499 - DocumentImageSubAgent - INFO - Initial JSON parse failed, attempting to fix common issues: Expecting value: line 1 column 1 (char 0)
+2025-10-20 00:24:33,500 - DocumentImageSubAgent - ERROR - Failed to parse even after fixes: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2025-10-20 00:24:38,486 - DocumentImageSubAgent - INFO - Initial JSON parse failed, attempting to fix common issues: Invalid \escape: line 1 column 40 (char 39)
+2025-10-20 00:24:38,487 - DocumentImageSubAgent - ERROR - Failed to parse even after fixes: Expecting ',' delimiter: line 1 column 39 (char 38)
+2025-10-20 00:30:48,957 - DocumentImageSubAgent - INFO - Initial JSON parse failed, attempting to fix common issues: Expecting value: line 1 column 1 (char 0)
+2025-10-20 00:30:48,958 - DocumentImageSubAgent - ERROR - Failed to parse even after fixes: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2025-10-20 00:31:07,461 - DocumentImageSubAgent - INFO - Initial JSON parse failed, attempting to fix common issues: Invalid \escape: line 1 column 40 (char 39)
+2025-10-20 00:31:07,462 - DocumentImageSubAgent - ERROR - Failed to parse even after fixes: Expecting ',' delimiter: line 1 column 39 (char 38)
+2025-10-20 00:31:18,171 - DocumentImageSubAgent - INFO - Initial JSON parse failed, attempting to fix common issues: Invalid \escape: line 1 column 40 (char 39)
+2025-10-20 00:31:18,172 - DocumentImageSubAgent - ERROR - Failed to parse even after fixes: Expecting ',' delimiter: line 1 column 39 (char 38)
+2025-10-20 00:31:23,204 - DocumentImageSubAgent - INFO - Processing request 04eef18b-c5b9-454f-a520-8d5256551f12: image
+2025-10-20 00:31:23,234 - DocumentImageSubAgent - INFO - Request 04eef18b-c5b9-454f-a520-8d5256551f12 completed in 0.03s
+2025-10-20 00:35:03,117 - DocumentImageSubAgent - INFO - Initial JSON parse failed, attempting to fix common issues: Expecting value: line 1 column 1 (char 0)
+2025-10-20 00:35:03,117 - DocumentImageSubAgent - ERROR - Failed to parse even after fixes: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2025-10-20 00:35:26,501 - DocumentImageSubAgent - INFO - Processing request be0e4a4c-62c4-4093-b729-cd981d7d479b: image
+2025-10-20 00:35:26,502 - DocumentImageSubAgent - INFO - Cache hit for request be0e4a4c-62c4-4093-b729-cd981d7d479b
+2025-10-20 00:53:30,663 - DocumentImageSubAgent - INFO - Initial JSON parse failed, attempting to fix common issues: Expecting value: line 1 column 1 (char 0)
+2025-10-20 00:53:30,664 - DocumentImageSubAgent - ERROR - Failed to parse even after fixes: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2025-10-20 00:53:37,785 - DocumentImageSubAgent - INFO - Processing request bc9f5916-c63e-4773-9bfa-c7530eb89d60: image
+2025-10-20 00:53:37,785 - DocumentImageSubAgent - INFO - Cache hit for request bc9f5916-c63e-4773-9bfa-c7530eb89d60
+2025-10-20 00:53:48,391 - DocumentImageSubAgent - INFO - Initial JSON parse failed, attempting to fix common issues: Expecting value: line 1 column 1 (char 0)
+2025-10-20 00:53:48,392 - DocumentImageSubAgent - ERROR - Failed to parse even after fixes: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2025-10-20 00:53:59,746 - DocumentImageSubAgent - INFO - Processing request 73a7d4ca-3f9d-4fc5-9a5c-e507e7055c3a: image
+2025-10-20 00:53:59,746 - DocumentImageSubAgent - INFO - Cache hit for request 73a7d4ca-3f9d-4fc5-9a5c-e507e7055c3a
+2025-10-20 00:58:47,504 - DocumentImageSubAgent - INFO - DocumentImageSubAgent analysis_subagent cleaned up
+2025-10-20 01:00:14,162 - AnalysisSubAgent - INFO - PDF extraction library loaded
+2025-10-20 01:00:14,276 - AnalysisSubAgent - INFO - DOCX extraction library loaded
+2025-10-20 01:00:17,615 - AnalysisSubAgent - INFO - OCR library loaded
+2025-10-20 01:00:17,982 - AnalysisSubAgent - INFO - Image processing library loaded
+2025-10-20 01:00:17,982 - AnalysisSubAgent - INFO - AnalysisSubAgent production_analyzer initialized
+2025-10-20 01:00:44,043 - AnalysisSubAgent - INFO - Processing request c34620a5-78a2-49fc-ab16-686603ead579: image
+2025-10-20 01:00:44,421 - AnalysisSubAgent - WARNING - Advanced image analysis failed: OCR failed: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-10-20 01:00:44,422 - AnalysisSubAgent - INFO - Request c34620a5-78a2-49fc-ab16-686603ead579 completed in 0.38s
+2025-10-20 01:16:36,451 - AnalysisSubAgent - INFO - Processing request b197df03-ca82-4b74-81dd-c6357cef954b: image
+2025-10-20 01:17:07,353 - AnalysisSubAgent - INFO - AnalysisSubAgent production_analyzer cleaned up
